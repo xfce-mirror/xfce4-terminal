@@ -2787,7 +2787,7 @@ title_popover_help (GtkWidget *popover,
                     TerminalWindow *window)
 {
   /* open the "Set Title" paragraph in the "Usage" section */
-  xfce_dialog_show_help (GTK_WINDOW (window), "terminal", "usage#to_change_the_terminal_title", NULL);
+  xfce_dialog_show_help (GTK_WINDOW (window), "xfce4-terminal", "usage#changing_the_terminal_title", NULL);
 }
 
 
@@ -3104,7 +3104,7 @@ terminal_window_action_contents (TerminalWindow *window)
     terminal_window_dropdown_ignore_next_focus_out_event (TERMINAL_WINDOW_DROPDOWN (window));
 
   /* open the Terminal user manual */
-  xfce_dialog_show_help (GTK_WINDOW (window), "terminal", NULL, NULL);
+  xfce_dialog_show_help (GTK_WINDOW (window), "xfce4-terminal", NULL, NULL);
   return TRUE;
 }
 
