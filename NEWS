@@ -1,3 +1,58 @@
+1.2.1 (2026-12-22)
+=====
+- I18n: Update po/LINGUAS list
+- Fix documentation link to new namespace
+- Replace Shift+Enter with Shift-Enter
+- Allow Shift-Enter to input a newline instead of default Enter key 
+event
+- prefs-dialog: Make sure label text is wrapped
+- Support XDG_ACTIVATION_TOKEN and fix startup ID not getting set at all
+- Let scroll accels fall through unless their modifiers are held
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix unnecessary_null_check
+- Escape drag-and-dropped text to avoid unwanted code execution
+- Don't call xfce_session_remove_window() when session is shutting down
+- Make libxfce4session-client optional; fall back to XfceSMClient
+- Discard session on intentional, clean exit
+- Register toplevels with the session manager
+- Switch session-management to XfceSessionClient
+- Keep tab grid sizes in sync on resize-window requests
+- I18n: Update po/LINGUAS list
+- Honor gtk-enable-primary-paste
+- Remove G_GNUC_CONST
+- cppcheck: Fix redundantAssignment
+- cppcheck: Fix unreadVariable
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix unusedAllocatedMemory
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix unusedStructMember
+- cppcheck: Fix unknownMacro and syntaxError
+- build: Bump min required versions and remove dead code
+- gobject-linter: Fix untranslated_string
+- gobject-linter: Fix property_switch_exhaustiveness
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix missing_autoptr_cleanup
+- gobject-linter: Fix use_clear_functions
+- Intercept Shift+middle-click
+- I18n: Update po/LINGUAS list
+- screen: Reintroduce delay after resize signal
+- screen: Don't schedule tab title update when not needed
+- dropdown: Track icon theme change
+- Be sure to handle primary paste ourselves
+- build: Do not display full path in generated headers
+- build: Properly guard wayland code
+- Translation Updates:
+  Albanian, Arabic, Armenian (Armenia), Basque, Belarusian, Bulgarian,
+  Catalan, Chinese (China), Chinese (Taiwan), Croatian, Czech, Danish,
+  Dutch, Eastern Armenian, English (Australia), English (United
+  Kingdom), Estonian, Finnish, French, Galician, Georgian, German,
+  Greek, Hebrew, Hungarian, Icelandic, Indonesian, Interlingue,
+  Italian, Japanese, Kazakh, Korean, Lao, Latin, Latvian, Lithuanian,
+  Malay, Norwegian Bokmål, Occitan (post 1500), Persian (Iran), Polish,
+  Portuguese, Portuguese (Brazil), Romanian, Russian, Serbian, Slovak,
+  Slovenian, Spanish, Swedish, Tatar, Thai, Turkish, Ukrainian, Uyghur,
+  Vietnamese
+
 1.2.0 (2026-03-08)
 =====
 - build: Rename POTFILES.in to POTFILES
